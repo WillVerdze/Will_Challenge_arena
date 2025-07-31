@@ -97,10 +97,10 @@ def password_verification(pwd):
 
     # Final score and rating
     rating = scoring(score)
-    print(f"\n🔒 SECURITY ANALYSIS RESULTS")
+    print("\n SECURITY ANALYSIS RESULTS")
     print(f"Password: {pwd}")
     print(f"Score: {score}/120 ({rating})")
-    print(f"Suggestions: \n")
+    print("Suggestions: \n")
     for suggestion in suggestions:
         print(suggestion)
         
