@@ -1,0 +1,1 @@
+choice = int(input(("What is your choice(Only eter the number of the choice): ")))
