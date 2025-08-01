@@ -139,7 +139,7 @@ def run_quiz():
         print(f"Question {i}/{len(questions)}: {q['question']}")
 
         # Progress bar
-        progress = int((i / len(questions)) * 10)
+        progress = int((i / len(questions)) * 10) 
         print(f"[{'█' * progress}{'░' * (10 - progress)}] {int((i/len(questions))*100)}% Complete\n")
 
         # Show options A, B, C, D
